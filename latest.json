@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
+  "versionCode": 13,
   "versionName": "1.6",
   "parts": [
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b12/part-00",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b12/part-01",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b12/part-02"
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b13/part-00",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b13/part-01",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b13/part-02"
   ],
-  "sha256": "1e9f7c70cba82cbc0dbcfdb84007c51555e77c4754f5336674c1813317fe2951",
-  "notes": "Jarvis can now learn each person's voice (Settings, People) and knows who is talking. Voiceprints stay on this tablet."
+  "sha256": "77889bc5b25adc8fc6c5f3c68bd3d2d9ff7ed3122f0bcad4e3145769f1ee7969",
+  "notes": "Say \"Good morning\" (or \"Bon matin\") for a free briefing: weather, the front door, lights and the shopping list."
 }
