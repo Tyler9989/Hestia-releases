@@ -1,0 +1,10 @@
+{
+  "versionCode": 11,
+  "versionName": "1.6",
+  "parts": [
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6/part-00",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6/part-01"
+  ],
+  "sha256": "7d5c75794150f2c5c417a77b6b60844a9a1a494da33fee63ad0fb3511820642f",
+  "notes": "George and 27 more natural voices made on the tablet, numbers and names spoken properly, and one-tap updates from GitHub."
+}
