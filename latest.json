@@ -1,11 +1,11 @@
 {
-  "versionCode": 13,
+  "versionCode": 14,
   "versionName": "1.6",
   "parts": [
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b13/part-00",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b13/part-01",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b13/part-02"
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b14/part-00",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b14/part-01",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b14/part-02"
   ],
-  "sha256": "77889bc5b25adc8fc6c5f3c68bd3d2d9ff7ed3122f0bcad4e3145769f1ee7969",
-  "notes": "Say \"Good morning\" (or \"Bon matin\") for a free briefing: weather, the front door, lights and the shopping list."
+  "sha256": "be7aa6f754f71f8bdc1f9e81c3d38c9050cd6eb31ca52a60586c98f6e0940acb",
+  "notes": "Jarvis hears you better and says hello; full-page weather; longer PIN lockouts"
 }
