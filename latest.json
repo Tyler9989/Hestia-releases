@@ -1,11 +1,11 @@
 {
-  "versionCode": 14,
+  "versionCode": 15,
   "versionName": "1.6",
   "parts": [
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b14/part-00",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b14/part-01",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b14/part-02"
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b15/part-00",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b15/part-01",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b15/part-02"
   ],
-  "sha256": "be7aa6f754f71f8bdc1f9e81c3d38c9050cd6eb31ca52a60586c98f6e0940acb",
-  "notes": "Jarvis hears you better and says hello; full-page weather; longer PIN lockouts"
+  "sha256": "1540a9c9437e0432ec4958b81519297034a4a5a8bddb1af27918a094f8c3ae69",
+  "notes": "Fixes the silent Kokoro voices"
 }
