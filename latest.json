@@ -1,11 +1,11 @@
 {
-  "versionCode": 17,
+  "versionCode": 18,
   "versionName": "1.6",
   "parts": [
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b17/part-00",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b17/part-01",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b17/part-02"
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b18/part-00",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b18/part-01",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b18/part-02"
   ],
-  "sha256": "65af9f1e374daa25c83effe3fdbf0c3492e4e56eba41a656cbc0380a7fc59911",
-  "notes": "Routines, curtains and appliances"
+  "sha256": "e9c9f9f29f2600af0f24632a48aeade9f17e5a9353a223e46ec853a4b22d4a32",
+  "notes": "Smoother display: lighter background effects, a frame-rate meter in Settings \u203a Personalize \u203a Performance, and a Smoothest mode"
 }
