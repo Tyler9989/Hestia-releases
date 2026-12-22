@@ -1,11 +1,11 @@
 {
-  "versionCode": 20,
+  "versionCode": 21,
   "versionName": "1.6",
   "parts": [
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b20/part-00",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b20/part-01",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b20/part-02"
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b21/part-00",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b21/part-01",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b21/part-02"
   ],
-  "sha256": "ff626b93cc62a578634230e74beb6abebb17a0e02e68fb78561b2f1ebc7f3da7",
-  "notes": "New Hestia look: the Keystone icon, Limestone and Bronze colours and new fonts. You can still change everything in Settings, Personalize."
+  "sha256": "29c23c70c837180896aa94a85db4969c38a3f06c75f42dd9982427f3a6904568",
+  "notes": "Connect your real devices with Home Assistant (Settings \u203a Connections). Six favourite lights on Home, with All off. Lock and cameras no longer pretend to be connected. Safer PIN and alarm. Jarvis can add calendar events."
 }
