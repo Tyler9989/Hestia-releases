@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
+  "versionCode": 22,
   "versionName": "1.6",
   "parts": [
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b21/part-00",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b21/part-01",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b21/part-02"
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b22/part-00",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b22/part-01",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b22/part-02"
   ],
-  "sha256": "29c23c70c837180896aa94a85db4969c38a3f06c75f42dd9982427f3a6904568",
-  "notes": "Connect your real devices with Home Assistant (Settings \u203a Connections). Six favourite lights on Home, with All off. Lock and cameras no longer pretend to be connected. Safer PIN and alarm. Jarvis can add calendar events."
+  "sha256": "e69887da2a437cc69fc15fa0bbb9c30336cec4a44c84e095eab19090403ddcf1",
+  "notes": "Add devices of any brand right from Hestia: tap + on the Devices screen. It finds what is on your network, walks you through setup and asks what to call each one."
 }
