@@ -1,11 +1,11 @@
 {
-  "versionCode": 22,
+  "versionCode": 23,
   "versionName": "1.6",
   "parts": [
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b22/part-00",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b22/part-01",
-    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b22/part-02"
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b23/part-00",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b23/part-01",
+    "https://raw.githubusercontent.com/Tyler9989/Hestia-releases/main/Hestia-1.6-b23/part-02"
   ],
-  "sha256": "e69887da2a437cc69fc15fa0bbb9c30336cec4a44c84e095eab19090403ddcf1",
-  "notes": "Add devices of any brand right from Hestia: tap + on the Devices screen. It finds what is on your network, walks you through setup and asks what to call each one."
+  "sha256": "abfe06bf82e2fc69c1f44e1e93bde10a3d29d3fa1fef4243c6a5ca41847b7fcf",
+  "notes": "Simpler Settings with six tabs, all devices on one page by room, a PIN recovery code, home and away from your phones, and cameras and alarm sensors."
 }
